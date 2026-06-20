@@ -1,0 +1,16 @@
+/* 1. IMPORTAMOS GOOGLE ANTES QUE TAILWIND */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+/* 2. LUEGO CARGAMOS TAILWIND (Así Tailwind tiene más poder y gana) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. SOLO dejamos la configuración visual (relleno y grosor por defecto) */
+.material-symbols-rounded {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
